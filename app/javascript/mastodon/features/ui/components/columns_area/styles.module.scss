@@ -1,7 +1,6 @@
 @use '@/styles/mastodon/variables' as *;
 
 .root {
-  --main-column-max-width: 600px;
   --sidebar-width: var(--main-navigation-width);
 
   &[data-collapsed='true'] {
@@ -9,8 +8,9 @@
   }
 
   // This grid definition is shared with the composer
-  --columns-area-grid-columns: minmax(var(--sidebar-width), 1fr)
-    minmax(0, var(--main-column-max-width)) minmax(0, 1fr);
+  --columns-area-grid-columns: var(--sidebar-width)
+    minmax(0, 1fr) 0px;
+  column-gap: 8px;
 
   display: flex;
   flex-direction: column;

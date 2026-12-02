@@ -13,8 +13,8 @@ html {
   --font-monospace: mastodon-font-monospace, monospace;
   --outline-focus-default: 2px solid var(--color-border-brand);
   --avatar-border-radius: var(--radius-round);
-  --max-media-height-small: 460px;
-  --max-media-height-large: 566px;
+  --max-media-height-small: none;
+  --max-media-height-large: none;
   --mobile-bottom-nav-height: 65px;
   --main-navigation-width: 288px;
   --main-navigation-width-collapsed: 64px;
